@@ -7,4 +7,4 @@
 [Открыть GitHub](https://github.com/)
 
 ## Снимок проекта
-![Главная страница репозитория](screenshots/home.png)
+![Главная страница репозитория](/screenchots/home.png)
